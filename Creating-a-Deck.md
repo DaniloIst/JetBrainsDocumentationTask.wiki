@@ -1,0 +1,15 @@
+# Making an Anki deck
+
+## Creating the deck
+*  To create an Anki deck you should open the Anki application and locate the button Create Deck in the middle bottom part of the app.
+
+## Adding cards to the deck
+
+1. To add cards to your deck navigate to the middle top part of the application and click the Add button.
+
+    ![image](https://github.com/DaniloIst/JetBrainsDocumentationTask/assets/168277245/5cd95f8c-ef5d-41dc-bd70-fb5121456be9)
+
+2. Now a popup window should open and you can add your cards by typing in text boxes Front and Back and clicking apply. To find out about different types of cards click [here]().
+
+
+ 
