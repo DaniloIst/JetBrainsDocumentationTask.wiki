@@ -1,2 +1,7 @@
 **Getting started**
 
+* Installation:
+  * [Windows]()
+
+
+
