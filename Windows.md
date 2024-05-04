@@ -12,7 +12,9 @@
 
        1.1.1 Click the download button to take you to the next section where you can choose between -qt5 and -qt6.
 
-       1.1.2 After the exe file has been installed on your device run it by double clicking and choose the destination folder of the location.
+        1.1.1.1 Recent versions of Anki come in qt5 and qt6 variants the qt6 version is newer and more improved with faster image loading and various bugfixes only disadvantage some add-ons currently only work on the qt5 version.
+
+       1.1.2 After the exe file has been installed on your device run it by double-clicking and choosing the destination folder of the location.
 
         1.1.2.1 If you see any errors click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors)
        
