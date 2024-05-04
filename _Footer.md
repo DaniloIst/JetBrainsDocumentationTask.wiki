@@ -1,6 +1,1 @@
-# This documentation will cover:
-  1. The process of Installation
-  2. Connecting to Cloud
-  3. Setting up your first deck 
-  4. Importing the existing deck from the internet
-  5. Usage of the deck
+# This documentation is a dummy for an internship test it is not in any way related to the official AnkiWeb application.
