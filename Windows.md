@@ -10,11 +10,11 @@
       
      1.1 [64-bit](https://apps.ankiweb.net/)
 
-       1.1.1 Click the download button to take you to the next section where you can choose between -qt5 and -qt6.
+           1.1.1 Click the download button to take you to the next section where you can choose between -qt5 and -qt6.
 
-       1.1.2 After the exe file has been installed on your device run it and choose the destination folder of the location.
+           1.1.2 After the exe file has been installed on your device run it and choose the destination folder of the location.
 
-       1.1.2.1 If you see any errors click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors)
+             1.1.2.1 If you see any errors click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors)
        
      
      1.2 [32-bit](https://github.com/ankitects/anki/releases/tag/2.1.35)
