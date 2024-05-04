@@ -6,3 +6,5 @@
 
 ## Installation
  1. Click the download button on the Anki website to go there click [here](https://apps.ankiweb.net/) it will take you to the next section where you can choose between -qt5 or -qt6 if you want to know the difference between these two versions click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Qt5-vs-Qt6)
+
+2. Locate the downloaded file move it Applications folder and run it.
