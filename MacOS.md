@@ -1,3 +1,8 @@
 # Installing the Windows version of Anki
 
 ## Requirements
+* Recent Anki releases require a Mac running macOS 10.13.4 or later.
+* If you have any macOS between 10.10 and 10.13.3 the latest release of Anki for those platforms is Anki 2.1.35 if you are on an old machine you can get an older version as well.
+
+## Installation
+ 1. 
