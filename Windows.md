@@ -16,10 +16,10 @@
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. 2. 1. Choose the windows-alternate.exe ![image](https://github.com/DaniloIst/JetBrainsDocumentationTask/assets/168277245/a0eb6fd1-d2ff-4052-ab06-f2526a47ea58)
 
-
+***
  &nbsp;&nbsp;&nbsp;&nbsp;2. After the exe file has been installed on your device run it by double-clicking and choosing the destination folder of the location
 
-
+***
 &nbsp;&nbsp;&nbsp;3. If you see any errors click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors)
   
 
