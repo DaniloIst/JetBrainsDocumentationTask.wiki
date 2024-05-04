@@ -3,7 +3,7 @@
 ## Requirements
 
 * Recent Anki releases will require a computer that runs a 64-bit version of Windows 10 or 11.
-* For the 32-bit version, the latest supported versions of Windows are 7 and 8.1.
+* For the 32-bit version, the last released version is supported only for Windows 7 and 8.1.
 
 ## Installation
   1. To download Anki choose one of the following links.
