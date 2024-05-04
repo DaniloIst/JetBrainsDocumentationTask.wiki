@@ -1,5 +1,5 @@
 # Installing the Windows version of Anki
-
+***
 ## Requirements
 
 * Recent Anki releases will require a computer that runs a 64-bit version of Windows 10 or 11.
