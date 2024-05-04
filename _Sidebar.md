@@ -12,3 +12,6 @@
 * Connecting to Cloud:
 
 
+**Setting up your deck**
+
+
