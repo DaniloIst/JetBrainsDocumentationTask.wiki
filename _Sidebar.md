@@ -1,6 +1,6 @@
 **Home**
- * [Home]()
 
+ * [Home](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/)
 
 **Getting started**
 
