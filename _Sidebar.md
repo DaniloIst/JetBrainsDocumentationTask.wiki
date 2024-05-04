@@ -16,7 +16,7 @@
 
 * [Create your deck]()
 
-   *[Card adding UI]()
+   * [Card adding UI]()
   
 
 * [Import a deck]()
