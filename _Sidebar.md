@@ -14,7 +14,7 @@
 
 **Setting up your deck**
 
-* [Create your deck]()
+* [Create your deck](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Creating-a-Deck)
 
    * [Card adding UI]()
   
