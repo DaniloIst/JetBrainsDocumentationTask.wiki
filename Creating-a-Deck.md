@@ -1,5 +1,9 @@
 # Making an Anki deck
 
+## What is an Anki deck
+
+An Anki deck is a group of cards. You can place cards in different decks to study parts of your card collection instead of studying everything at once. 
+
 ## Creating the deck
 *  To create an Anki deck you should open the Anki application and locate the button Create Deck in the middle bottom part of the app.
 
