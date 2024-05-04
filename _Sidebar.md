@@ -6,6 +6,9 @@
 
 * Installation:
   * [Windows](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Windows)
+  * [Linux](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Windows)
+  * [MacOS](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Windows)
+
 
 
 
