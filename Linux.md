@@ -14,8 +14,18 @@
     
     1.2 If you're on Ubuntu 24.04 and Anki won't start, please read [this](https://forums.ankiweb.net/t/issues-running-on-ubuntu-24-04/40974) thread.
 
- 2. Click the download button on the Anki website to go there click [here](https://apps.ankiweb.net/) it will take you to the next section where you can choose between -qt5 or -qt6 if you want to know the difference between these two version click [here]()
+ 2. Click the download button on the Anki website to go there click [here](https://apps.ankiweb.net/) it will take you to the next section where you can choose between -qt5 or -qt6 if you want to know the difference between these two versions click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Qt5-vs-Qt6)
 
+3. If zstd is not already installed on your system run this command: `sudo apt install zstd`.
 
+4. Now locate to downloads directory and run the following command:
 
-  
+```
+tar xaf Downloads/anki-2XXX-linux-qt6.tar.zst
+
+cd anki-2XXX-linux-qt6
+
+sudo ./install.sh
+```
+  &nbsp;&nbsp; 4.1. On some Linux systems, you may need to use this command `tar xaf --use-compress-program=unzstd`.
+
