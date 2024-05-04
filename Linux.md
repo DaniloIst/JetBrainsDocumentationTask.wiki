@@ -14,7 +14,7 @@
     
     1.2 If you're on Ubuntu 24.04 and Anki won't start, please read [this](https://forums.ankiweb.net/t/issues-running-on-ubuntu-24-04/40974) thread.
 
- 2. Click the download button on the Anki website to go there click [here](https://apps.ankiweb.net/)
+ 2. Click the download button on the Anki website to go there click [here](https://apps.ankiweb.net/) it will take you to the next section where you can choose between -qt5 or -qt6 if you want to know the difference between these two version click [here]()
 
 
 
