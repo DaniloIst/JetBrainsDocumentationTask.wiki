@@ -9,7 +9,7 @@
 
     ![image](https://github.com/DaniloIst/JetBrainsDocumentationTask/assets/168277245/5cd95f8c-ef5d-41dc-bd70-fb5121456be9)
 
-2. Now a popup window should open and you can add your cards by typing in text boxes Front and Back and clicking apply. To find out about different types of cards click [here]().
+2. Now a popup window should open and you can add your cards by typing in text boxes Front and Back and clicking the add. To find out about different types of cards click [here]().
 
 
  
