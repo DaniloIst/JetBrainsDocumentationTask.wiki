@@ -1,7 +1,7 @@
 **Getting started**
 
 * Installation:
-  * [Windows]()
+  * [Windows](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Windows)
 
 
 
