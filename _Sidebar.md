@@ -17,6 +17,8 @@
 * [Create your deck](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Creating-a-Deck)
 
    * [Card adding UI]()
+
+   * [Types of cards](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Card-Types)
   
 
 * [Import a deck]()
