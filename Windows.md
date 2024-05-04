@@ -14,7 +14,7 @@
 
        1.1.2 After the exe file has been installed on your device run it and choose the destination folder of the location.
 
-         1.1.2.1 If you see any errors click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors)
+        1.1.2.1 If you see any errors click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors)
        
      
      1.2 [32-bit](https://github.com/ankitects/anki/releases/tag/2.1.35)
