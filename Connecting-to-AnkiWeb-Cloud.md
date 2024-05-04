@@ -10,7 +10,12 @@
 
       ![image](https://github.com/DaniloIst/JetBrainsDocumentationTask/assets/168277245/5c5496a1-a444-4cb5-8075-727f5e927bba)
 
-   4. After a window pops up you will need to fill in two things your AnkiWeb ID which is your email and your Password which you used to make your AnkiWeb account, now all of your decks will be saved on a cloud.
+   4. After a window pops up you will need to fill in two things your AnkiWeb ID which is your email and your Password which you used to make your AnkiWeb account, syncing is enabled by default, and Anki will automatically sync each time your collection is closed or opened if you wish you can disable automatic syncing in Anki`s preferences. 
+
+## Possible conflicts
+ 1. Under normal circumstances, reviews and note edits can be merged, so if you review or edit on two different devices before syncing, Anki will preserve your changes from both locations. If the same card has been reviewed in two different locations, both reviews will be marked in the revision history, and the card will be kept in the state it was when it was most recently answered.
+ 
+
 
 
 
