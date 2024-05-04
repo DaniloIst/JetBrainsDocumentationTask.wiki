@@ -12,22 +12,15 @@
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. 1. 1. Click the download button to take you to the next section where you can choose between -qt5 and -qt6 if you want to know more about their differences click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Qt5-vs-Qt6).
 
-
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. 1. 2. After the exe file has been installed on your device run it by double-clicking and choosing the destination folder of the location
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. 1. 2. 1.  If you see any errors click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors)
-
 &nbsp;&nbsp;&nbsp;  1. 2. [32-bit](https://github.com/ankitects/anki/releases/tag/2.1.35)
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. 2. 1. Choose the windows-alternate.exe ![image](https://github.com/DaniloIst/JetBrainsDocumentationTask/assets/168277245/a0eb6fd1-d2ff-4052-ab06-f2526a47ea58)
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. 2. 2. The rest of the process is the same as for the 64-bit version.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;2. After the exe file has been installed on your device run it by double-clicking and choosing the destination folder of the location
 
 
- 
-
-
-
+&nbsp;&nbsp;&nbsp;3. If you see any errors click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors)
   
 
 
