@@ -12,8 +12,11 @@
      
      1.2 * [32-bit](https://github.com/ankitects/anki/releases/tag/2.1.35)
       
-    
-     ![image](https://github.com/DaniloIst/JetBrainsDocumentationTask/assets/168277245/a0eb6fd1-d2ff-4052-ab06-f2526a47ea58)
+     1.2.1 ![image](https://github.com/DaniloIst/JetBrainsDocumentationTask/assets/168277245/a0eb6fd1-d2ff-4052-ab06-f2526a47ea58)
+     
+     
+
+
 
 
 
