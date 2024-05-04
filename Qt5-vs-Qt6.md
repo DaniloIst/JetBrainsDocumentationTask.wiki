@@ -1,5 +1,5 @@
 # Differences between Qt5 and Qt6.
- Recent versions of Anki come in qt5 and qt6 variants the qt6 version is newer and more improved here are some Pros and Cons when it comes to using qt6.
+ Recent versions of Anki come in qt5 and qt6 variants the qt6 version is newer and more improved. Here are some pros and cons when it comes to using qt6.
 ***
 ## &nbsp;Windows
 ### &nbsp;&nbsp; Pros:
