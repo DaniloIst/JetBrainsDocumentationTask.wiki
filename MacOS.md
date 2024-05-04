@@ -1,1 +1,3 @@
-# Installation for MacOs
+# Installing the Windows version of Anki
+
+## Requirements
