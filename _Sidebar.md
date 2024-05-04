@@ -14,7 +14,10 @@
 
 **Setting up your deck**
 
-* Create your deck:
+* [Create your deck]()
 
-* Import a deck:
+   *[Card adding UI]()
+  
+
+* [Import a deck]()
 
