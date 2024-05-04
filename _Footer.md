@@ -1,1 +1,1 @@
-# This documentation is a dummy for an internship test it is not in any way related to the official AnkiWeb application.
+This documentation is a dummy for an internship test it is not in any way related to the official AnkiWeb application.
