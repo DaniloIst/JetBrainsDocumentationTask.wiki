@@ -8,11 +8,15 @@
 ## Installation
   1. To download Anki choose one of the following links.
       
-     1.1 [64-bit]()
+     1.1 [64-bit](https://apps.ankiweb.net/)
+       1.1.1 Click the download button to take you to the next section where you can choose between -qt5 and -qt6.
+       1.1.2 After the exe file has been installed on your device run it and choose the destination folder of the location.
+       1.1.2.1 If you see any errors click [here]()
+       
      
      1.2 [32-bit](https://github.com/ankitects/anki/releases/tag/2.1.35)
       
-     1.2.1 ![image](https://github.com/DaniloIst/JetBrainsDocumentationTask/assets/168277245/a0eb6fd1-d2ff-4052-ab06-f2526a47ea58)
+      1.2.1 ![image](https://github.com/DaniloIst/JetBrainsDocumentationTask/assets/168277245/a0eb6fd1-d2ff-4052-ab06-f2526a47ea58)
      
      
 
