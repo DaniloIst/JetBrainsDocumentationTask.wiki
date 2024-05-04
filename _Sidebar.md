@@ -9,6 +9,6 @@
   * [Linux](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Windows)
   * [MacOS](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Windows)
 
-
+* Connecting to Cloud:
 
 
