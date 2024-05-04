@@ -15,7 +15,6 @@ An Anki deck is a group of cards. You can place cards in different decks to stud
 
 2. Now a popup window should open and you can add your cards by typing in text fields Front and Back and clicking the add button. To find out about different types of cards click [here]().
 
-##
 
 
  
