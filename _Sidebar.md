@@ -6,7 +6,7 @@
 
 * Installation:
   * [Windows](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Windows)
-  * [Linux](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Windows)
+  * [Linux](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Linux)
   * [MacOS](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Windows)
 
 * Connecting to the Cloud:
