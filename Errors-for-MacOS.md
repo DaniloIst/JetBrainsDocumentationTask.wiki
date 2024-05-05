@@ -4,7 +4,7 @@
 
 * If you're experiencing display issues or crashes in Anki 23.10+, you can try changing the video driver in the preferences screen, and then restarting Anki.
 
-* Older Anki versions did not provide an option in the preferences but allowed you to adjust the driver by running the following command in the Terminal app:  &nbsp; &nbsp; &nbsp; ``` echo software > ~/Library/Application\ Support/Anki2/gldriver6 ```.
+* Older Anki versions did not provide an option in the preferences but allowed you to adjust the driver by running the following command in the Terminal app: ``` echo software > ~/Library/Application\ Support/Anki2/gldriver6 ```.
 
 ## eGPUs
 
