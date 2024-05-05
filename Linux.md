@@ -29,5 +29,5 @@ sudo ./install.sh
 ```
   &nbsp;&nbsp; 4.1. On some Linux systems, you may need to use this command `tar xaf --use-compress-program=unzstd`.
 
-5. If you are having any problems click [here]()
+5. If you are having any problems click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Linux-Errors)
 
