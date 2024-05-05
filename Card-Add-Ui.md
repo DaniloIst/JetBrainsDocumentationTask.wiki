@@ -1,6 +1,6 @@
 # UI for version 24.04.1(currently the latest release).
 
-![image](https://github.com/DaniloIst/JetBrainsDocumentationTask/assets/168277245/bccf3bc6-6c65-4f72-bedd-400288229b8a)
+![image](https://github.com/DaniloIst/JetBrainsDocumentationTask/assets/168277245/7945f1bb-7c17-4058-a35a-28c1e13e9c40)
 
 * **B** is for the Bold text function(Short cut: Ctrl + B).
 * _I_  is for the Italic text function(Short cut: Ctrl + I).
