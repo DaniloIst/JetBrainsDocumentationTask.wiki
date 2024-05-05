@@ -8,7 +8,7 @@
   * [Windows](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Windows)
   * [Linux](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Linux)
   * [MacOS](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/MacOS)
-  * [Differences between Qt5 and Qt6]()
+  * [Differences between Qt5 and Qt6](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Qt5-vs-Qt6)
 
 * Possible Errors when installing:
   * [Errors for Windows](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors-for-windows)
