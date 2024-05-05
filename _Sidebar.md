@@ -11,7 +11,7 @@
 
 * Possible Errors when installing:
   * [Errors for Windows](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors-for-windows)
-  * [Errors for Linux](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Linux)
+  * [Errors for Linux](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Linux-Errors)
   * [Errors for MacOS](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors-for-MacOS)
  
 * Connecting to the Cloud:
