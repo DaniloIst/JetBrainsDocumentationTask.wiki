@@ -9,4 +9,4 @@
 
 2. Locate the downloaded file move it Applications folder and run it.
 
-3. If you are having any problems click [here]()
+3. If you are having any problems click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors-for-MacOS)
