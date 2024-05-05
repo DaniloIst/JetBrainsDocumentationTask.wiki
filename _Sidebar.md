@@ -26,5 +26,5 @@
    * [Types of cards](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Card-Types)
   
 
-* [Import a deck]()
+* [Import a deck](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Importing-a-Deck)
 
