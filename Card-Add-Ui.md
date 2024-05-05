@@ -10,7 +10,7 @@
 
 * The `Cards` button will let you customize your cards even more
 
-* `**B**` is for the Bold text function(Short cut: Ctrl + B).
+* **B** is for the Bold text function(Short cut: Ctrl + B).
 
 * _I_  is for the Italic text function(Short cut: Ctrl + I).
 
