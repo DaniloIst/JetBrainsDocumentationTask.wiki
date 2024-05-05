@@ -19,7 +19,7 @@
 
  &nbsp;&nbsp;&nbsp;&nbsp;2. After the exe file has been installed on your device run it by double-clicking and choosing the destination folder of the location
 
-&nbsp;&nbsp;&nbsp;3. If you see any errors click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors)
+&nbsp;&nbsp;&nbsp;3. If you see any errors click [here](https://github.com/DaniloIst/JetBrainsDocumentationTask/wiki/Errors-for-windows)
   
 
 
